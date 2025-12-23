@@ -1,0 +1,197 @@
+/* 背景色 #121212 */
+.hb-layout__main,
+.hb-layout__fake-frame-left--top,
+.hb-layout__fake-frame-left--bottom,
+.hb-cpt__recent-hot-topic .hot-topic__topic-list .top-list__item + .top-list__item:before,
+.hb-cpt__recent-hot-topic .hot-topic__more:before,
+.bbs-link__related-recommend
+  .related-recommend__container
+  .related-recommend__link-item--content
+  + .related-recommend__link-item--content:before,
+.bbs-link__related-recommend
+  .related-recommend__container
+  .related-recommend__link-item--topic
+  + .related-recommend__link-item--topic:before,
+.hb-bbs-image-text:after,
+.link-reply:before,
+.link-comment__comment-children .comment-children__load-all:before,
+.hb-page__user-profile .user-profile__list .user-profile-article-item:after,
+.hb-page__user-profile .user-profile__list .user-profile-moment-item:after,
+.user-profile-section-footer:after,
+.search__suggestion .suggestion__item + .suggestion__item:after,
+.hb-search-result .search-result__tab-header:after,
+.search-result__space {
+  background-color: #121212 !important;
+}
+
+/* 背景色 #343a40 */
+.hb-view-header,
+.hb-bbs-home,
+.hb-cpt__recent-hot-topic,
+.hb-view-catalog,
+.related-recommend__container,
+.hb-view-download,
+.hb-cpt__platform-item,
+.hb-bbs-link,
+.hb-cpt__scroll-list,
+.hb-layout__fake-frame .hb-layout__fake-frame-container > .hb-cpt__loading.circle,
+.hb-cpt__loading.circle,
+.hb-cpt__popover-menu,
+.hb-cpt__pagination .hb-cpt__pagination-outer,
+.hb-cpt__slide-tab,
+.hb-cpt__popover-menu .hb-cpt__popover-menu-item.plain:hover,
+.hb-cpt__popover-menu .hb-cpt__popover-menu-item.danger:hover,
+.view-header__right .view-header__user-box .user-box__pull-list .user-box__btn:hover,
+.hb-cpt__route-to-app-wrapper .hb-cpt__route-to-app,
+.hb-cpt-login-mask .hb-cpt-login .left-box,
+.phone-login-wrapper,
+.hb-cpt-page-header .page-header__container .page-header__container-bg,
+.search-pull__default-page,
+.link-reply,
+.link-comment__comment-children .comment-children-item:hover:after,
+.link-reply__emoji-box .emoji-box__module-container,
+.link-reply__emoji-box .emoji-box__module-line .emoji-box__module-btn.active,
+.user-profile-section-footer,
+.hb-cpt__alert-wrapper .hb-cpt__alert,
+.hb-page__user-profile .post-link-wrapper .tab-list--wrapper .link-tab-list,
+.hb-page__user-follow-follower,
+.hb-page__user-follow .user-follow__tab-wrapper,
+.hb-page__user-follow-following,
+.game-rank__aside-hot-game,
+.search__pull-list {
+  background-color: #343a40 !important;
+}
+
+/* 背景色 #484e53 */
+.hb-cpt__popover-menu,
+.view-header__right .view-header__user-box .user-box__pull-list,
+.hb-view-catalog .hb-view-catalog__button:hover,
+.hb-view-catalog .hb-view-catalog__button.active,
+.search-pull__default-page .search__section.history .search__section-content .search__content-item,
+.search-pull__default-page .search__hot-rank .hot-rank__list .hot-rank__list-item:hover,
+.hb-layout__fake-frame,
+.hb-cpt-page-header,
+.link-comment__comment-children,
+.hb-bbs-link .hb-bbs-link__header .page-header--right .page-header__share-btn:hover:after,
+.hb-cpt-page-header .page-header__container .page-header__back-btn,
+.link-reply__emoji-box,
+.hb-page__user-profile .post-link-wrapper .tab-list--wrapper,
+.hb-cpt__alert-wrapper .hb-cpt__alert .hb-cpt__alert-btn-box .alert-btn-box__btn.cancel,
+.hb-page__user-profile .post-link-wrapper .tab-list--wrapper .link-tab-list .tab-active-block,
+.hb-cpt__follow-user-item:hover,
+.search__suggestion .suggestion__item:hover {
+  background-color: #484e53 !important;
+}
+
+/* 主页社区选项卡右渐变选择按钮 */
+.hb-cpt__pagination--right {
+  background: linear-gradient(to right, rgba(52, 58, 64, 0) 0%, #343a40 100%) !important;
+}
+
+/* 主页社区选项卡左渐变选择按钮 */
+.hb-cpt__pagination--left {
+  background: linear-gradient(to left, rgba(52, 58, 64, 0) 0%, #343a40 100%) !important;
+}
+
+/* 间隔线 */
+.hb-page__user-profile .user-profile-wrapper {
+  border-bottom: 4px solid #121212 !important;
+}
+
+/* 返回顶部按钮 */
+.scroll-list__top-btn {
+  background-color: #343a40 !important;
+}
+
+/* 主页帖子展示卡片边角 */
+svg.top-line--left path,
+svg.top-line--right path,
+svg.bottom-line--left path,
+svg.bottom-line--right path {
+  fill: #343a40 !important;
+}
+
+/* 主页社区选项卡与帖子展示间隔横线 */
+/* 帖子展示间隔横线 */
+.bbs-home__topic-list-wrapper.hb-bbs-home__splitline::after,
+.hb-bbs-home .hb-bbs-home__splitline:after {
+  background-color: #121212 !important;
+}
+
+/* 文字 major */
+.hb-cpt__bbs-content .bbs-content__title,
+.hb-bbs-home .bbs-home__topic-list-wrapper .bbs-home__topic-list .bbs-home__topic-item .bbs-home__topic-name,
+.hb-cpt__recent-hot-topic .hot-topic__header .hot-topic__name,
+.view-header__right .view-header__user-box .user-box__username,
+.hb-cpt__popover-menu .hb-cpt__popover-menu-item.plain,
+.view-header__right .view-header__user-box .user-box__pull-list .user-box__btn,
+.heybox-common_email_line_24x24::before,
+.hb-view-catalog .hb-view-catalog__button .btn-name,
+.heybox-common_list2_line_24x24:before,
+.heybox-company:before,
+.search-pull__default-page .search__section .search__section-header .search__section-title,
+.bbs-link__related-recommend .related-recommend__container .related-recommend__container--header,
+.bbs-link__related-recommend
+  .related-recommend__container
+  .related-recommend__link-item--content
+  .related-recommend__link-item--left
+  .link-item__title,
+.hb-bbs-link .page-header__user-info .page-header__user-wrapper .page-header__username,
+.link-section-user .link-user__user-wrapper .link-user__info .user-info__line-1 .link-user__username,
+.section-title__content,
+.hb-cpt__slide-tab .slide-tab__tab-item .slide-tab__tab-label,
+.hb-cpt__slide-tab .slide-tab__tab-item .slide-tab__tab-cnt,
+.link-comment__comment-item-header .comment-item-header__info-box .info-box__line-1 .info-box__username,
+.hb-bbs-link .hb-bbs-link__header .page-header--right .page-header__share-btn .hb-icon:before,
+.hb-cpt-page-header .page-header__container .page-header__back-btn .back-btn__text,
+.heybox-left:before,
+.hb-page__user-profile .user-profile-wrapper .bbs-info .bbs-info-item .label,
+.user-profile-user-head .info-box .name-box .name,
+.hb-cpt__alert-wrapper .hb-cpt__alert .hb-cpt__alert-title,
+.hb-cpt__alert-wrapper .hb-cpt__alert .hb-cpt__alert-btn-box .alert-btn-box__btn.cancel,
+.hb-cpt__follow-user-item .follow-user-item__user-info-content .follow-user-item__username,
+.game-rank__aside-hot-game .aside-hot-gmae__header,
+.game-rank__aside-hot-game .aside-hot-game__content .aside-hot-game__game-item .game-item__name,
+.search__suggestion .suggestion__item .suggestion__item-content .suggestion__item-content--name strong {
+  color: #e5eaf3 !important;
+}
+
+/* 文字 content */
+.hb-cpt__bbs-content .bbs-content__content,
+.hb-cpt__platform-item .platform-item__name,
+.hb-view-download .text-box .text-box__line-2,
+.hb-cpt__route-to-app-wrapper .hb-cpt__route-to-app .route-to-app__title-line,
+.hb-cpt__route-to-app-wrapper .hb-cpt__route-to-app .route-to-app__downline-desc,
+.search-pull__default-page .search__hot-rank .hot-rank__list .hot-rank__list-item .hot-rank__list-item-game-name,
+.search-pull__default-page .search__section.discover .search__section-content .search__content-item--name,
+.bbs-link__related-recommend
+  .related-recommend__container
+  .related-recommend__link-item--content
+  .related-recommend__link-item--left
+  .link-item__desc,
+.image-text__content,
+.link-comment__comment-item .comment-item__content-container .comment-item__content,
+.link-comment__comment-children .comment-children-item .children-item__comment-content,
+.hb-page__user-profile .post-link-wrapper .tab-list--wrapper .link-tab-list .tab-item {
+  color: #a3a6ad !important;
+}
+
+/* 文字 sub */
+.hb-cpt__bbs-list-content .bbs-list-content__header .header__user .list-content__username,
+.hb-cpt__topic-entrance .hot-topic-item__cotnent .hot-topic-item__name,
+.hb-view-download .text-box .text-box__line-1,
+.hb-cpt__topic-entrance .hot-topic-item__cotnent .hot-topic-item__name,
+.search-pull__default-page .search__section.history .search__section-content .search__content-item--name,
+.hb-page__user-profile .user-profile-wrapper .bbs-info .bbs-info-item .value,
+.search__suggestion .suggestion__item .suggestion__item-content .suggestion__item-content--name {
+  color: #cfd3dc !important;
+}
+
+/* 文字 tag */
+span.content-tag-text,
+.link-comment__comment-children .comment-children-item .children-item__comment-creator,
+.link-comment__comment-children .comment-children-item .children-item__comment-content a,
+.hb-cpt-login-mask .hb-cpt-login .left-box .fourteen-days .protocal,
+.hb-search-result .search-result__list em {
+  color: #409eff !important;
+}
